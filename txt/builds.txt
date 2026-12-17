@@ -1,6 +1,6 @@
 id="plugin.program.kovisetup"
 version="2026.10"
-zip="https://github.com/DroidIPTV/repo/tree/main/plugin.program.kovisetup/"
+zip="https://github.com/DroidIPTV/repo/raw/refs/heads/main/plugin.program.kovisetup/plugin.program.kovisetup-2026.10.zip"
 
 
 name="KOVI Plus Build"
